@@ -86,7 +86,7 @@ export default function Home() {
       <div className="mx-auto max-w-6xl">
         <header className="mb-6">
           <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-            PDF AI
+            PDF AI Assistant
           </h1>
         </header>
 
