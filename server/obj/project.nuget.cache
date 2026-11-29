@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "dgSpecHash": "5Vt5w1RLcwc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\krush\\OneDrive\\Desktop\\chatbot\\server\\PdfAiAssistant.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\krush\\.nuget\\packages\\dnsclient\\1.6.1\\dnsclient.1.6.1.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.12\\microsoft.aspnetcore.openapi.10.0.12.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\microsoft.openapi\\2.12.0\\microsoft.openapi.2.12.0.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\mongodb.bson\\3.14.1\\mongodb.bson.3.14.1.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\mongodb.driver\\3.14.1\\mongodb.driver.3.14.1.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\pdfpig\\0.1.16\\pdfpig.0.1.16.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\sharpcompress\\0.48.1\\sharpcompress.0.48.1.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\snappier\\1.3.1\\snappier.1.3.1.nupkg.sha512",
+    "C:\\Users\\krush\\.nuget\\packages\\zstdsharp.port\\0.7.3\\zstdsharp.port.0.7.3.nupkg.sha512"
+  ],
+  "logs": []
+}
