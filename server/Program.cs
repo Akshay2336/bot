@@ -37,7 +37,8 @@ builder.Services.AddCors(options =>
                 "http://localhost:5173",
                 "http://127.0.0.1:5173",
                 "https://bot-seven-wine.vercel.app",
-                "https://bot-git-main-akshay2336s-projects.vercel.app")
+                "https://bot-git-main-akshay2336s-projects.vercel.app",
+                "https://bot-g0mwkabtc-akshay2336s-projects.vercel.app")
             .AllowAnyHeader()
             .AllowAnyMethod());
 });
