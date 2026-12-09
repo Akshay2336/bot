@@ -29,7 +29,7 @@ builder.Services.AddSingleton<MongoChunkStore>();
 builder.Services.AddScoped<DocumentService>();
 builder.Services.AddScoped<ChatService>();
 
-// Configure CORS to allow local and deployed React frontends.
+// Configure CORS.
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
@@ -46,14 +46,19 @@ builder.Services.AddCors(options =>
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
+
+// Enable OpenAPI in all environments.
+app.MapOpenApi();
+
+// Simple health-check endpoint.
+app.MapGet("/health", () => Results.Ok(new
 {
-    app.MapOpenApi();
-}
+    status = "healthy",
+    service = "PDF AI Assistant API"
+}));
 
 app.UseHttpsRedirection();
 
-// CORS must run before authorization and controller endpoints.
 app.UseCors("Frontend");
 
 app.UseAuthorization();
