@@ -33,12 +33,13 @@ builder.Services.AddScoped<ChatService>();
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
-        policy.WithOrigins(
-                "http://localhost:5173",
-                "http://127.0.0.1:5173",
-                "https://bot-seven-wine.vercel.app",
-                "https://bot-git-main-akshay2336s-projects.vercel.app",
-                "https://bot-g0mwkabtc-akshay2336s-projects.vercel.app")
+    policy.WithOrigins(
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "https://bot-seven-wine.vercel.app",
+    "https://bot-git-main-akshay2336s-projects.vercel.app",
+    "https://bot-g0mwkabtc-akshay2336s-projects.vercel.app",
+    "https://chat-peach-seven-49.vercel.app")
             .AllowAnyHeader()
             .AllowAnyMethod());
 });
